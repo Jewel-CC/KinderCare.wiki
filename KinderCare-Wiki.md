@@ -6,7 +6,9 @@ INFO 3602 Project: KinderCare
 Group Members:
 
 Jewel Coker - 816014352
+
 Jevon Greenridge - 816010441
+
 Sade Audain - 816013000
  
 
