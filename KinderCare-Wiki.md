@@ -21,7 +21,9 @@ The following individuals contribute toward the development and implantation of 
 Their names are as followed:
 
 Jewel Coker – Project Lead - jewel.coker@my.uwi.edu
+
 Jevon Greenridge - Development Lead - jevon.greenridge@my.uwi.edu
+
 Sade Audain – Documenter Lead- sade.audain@my.uwi.edu
  
  
