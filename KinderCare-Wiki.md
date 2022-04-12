@@ -43,8 +43,8 @@ The Content structure, or Information Architecture (IA), is comprised of various
 Site Map
 - Home
 - Activities
-      - Workouts
-      - Our Games
+    - Workouts
+    - Our Games
 - Products
     - DIY Toys
 - Education
